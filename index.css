@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  .font-serif {
+    font-family: 'Newsreader', 'Playfair Display', Georgia, Cambria, serif;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
