@@ -1,0 +1,6 @@
+{
+  "name": "SpotTube Music",
+  "description": "Unified Spotify and YouTube cross-platform music search and seamless playback experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
